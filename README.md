@@ -15,7 +15,7 @@ Computer science student at the University of Kentucky.
 | Project | Inside the repository |
 | :--- | :--- |
 | **[Dice Roll Computer Vision](https://github.com/photometria/Dice-Roll-Computer-Vision)** | Reading dice rolls from images with computer vision. |
-| **[Skin Lesion Classification](https://github.com/ianrowe12/cs301-skin-lesion)** | A seven-class image classifier built by our CS 301 team. I wrote the [command-line demo](https://github.com/ianrowe12/cs301-skin-lesion/pull/11) that shows the model’s top three predictions for each image. |
+| **Skin Lesion Classification** | A seven-class image classifier built by our CS 301 team. I wrote the command-line demo that shows the model’s top three predictions for each image. |
 
 
 
