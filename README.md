@@ -1,18 +1,25 @@
+<div align="center">
+
 # photometria
 
-I'm a computer science student at the University of Kentucky with an interest in computer vision and game development.
+`computer vision` &nbsp; / &nbsp; `machine learning` &nbsp; / &nbsp; `game development`
 
-## Selected work
+Computer science student at the University of Kentucky.
 
-### [Skin Lesion Classification](https://github.com/ianrowe12/cs301-skin-lesion)
+</div>
 
-Our CS 301 team worked on classifying skin lesion images into seven categories using the HAM10000 dataset. I wrote a command-line demo that loads the trained model, runs it on a folder of images, and prints the three highest-scoring classes for each image. I also included sample images and setup instructions so someone else could try it.
+---
 
-[View my demo contribution](https://github.com/ianrowe12/cs301-skin-lesion/pull/11)
+### 🟦 Selected work
 
-### [Dice Roll Computer Vision](https://github.com/photometria/Dice-Roll-Computer-Vision)
+| Project | Inside the repository |
+| :--- | :--- |
+| **[Dice Roll Computer Vision](https://github.com/photometria/Dice-Roll-Computer-Vision)** | Reading dice rolls from images with computer vision. |
+| **[Skin Lesion Classification](https://github.com/ianrowe12/cs301-skin-lesion)** | A seven-class image classifier built by our CS 301 team. I wrote the [command-line demo](https://github.com/ianrowe12/cs301-skin-lesion/pull/11) that shows the model’s top three predictions for each image. |
 
-A computer vision project that takes a familiar problem—reading a roll of dice—and approaches it through image processing.
+
+
+
 
 <!--
 **photometria/photometria** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
