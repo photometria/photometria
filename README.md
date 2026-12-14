@@ -4,8 +4,7 @@
 
 `software engineering` &nbsp; / &nbsp; `computer vision` &nbsp; / &nbsp; `game development`
 
-Computer science student at the University of Kentucky · Expected graduation December 2027  
-CompTIA Security+ certified
+Computer science student at the University of Kentucky 
 
 </div>
 
