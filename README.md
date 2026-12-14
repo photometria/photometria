@@ -2,33 +2,18 @@
 
 # photometria
 
-`computer vision` &nbsp; / &nbsp; `machine learning` &nbsp; / &nbsp; `game development`
+`software engineering` &nbsp; / &nbsp; `computer vision` &nbsp; / &nbsp; `game development`
 
-Computer science student at the University of Kentucky.
+Computer science student at the University of Kentucky · Expected graduation December 2027  
+CompTIA Security+ certified
 
 </div>
 
+## Selected projects
 
-
-
-| Project | Inside the repository |
+| Project | What I built |
 | :--- | :--- |
-| **[Dice Roll Computer Vision](https://github.com/photometria/Dice-Roll-Computer-Vision)** | Reading dice rolls from images with computer vision. |
-| **Skin Lesion Classification** | A seven-class image classifier built by our CS 301 team. I wrote the command-line demo that shows the model’s top three predictions for each image. |
-| **[BayFlow](https://github.com/photometria/bayflow)** | A 3D print queue system built with Spring Boot and PostgreSQL. It keeps track of what’s waiting to print, which material each job needs, and when it was submitted. |
-
-
-<!--
-**photometria/photometria** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| **[BayFlow](https://github.com/photometria/BayFlow)** | A 3D print queue for makerspaces built with Java and Spring Boot. I used PostgreSQL to prevent double bookings and tested what happens when two operators claim the same printer at once. |
+| **[Dice Roll Computer Vision](https://github.com/photometria/Dice-Roll-Computer-Vision)** | I built a MATLAB webcam reader for a physical board game, then wrote a [Python and OpenCV version](https://github.com/photometria/Dice-Roll-Computer-Vision/tree/python-image-reader/python) that reads multiple dice from one photo. |
+| **[Card Battle](https://github.com/photometria/card-battle)** | A browser card game with invite rooms, player accounts and a Node.js server that saves progress. Players earn credits from wins and spend them on cosmetics. |
+| **Skin Lesion Classification** | Our CS 301 team trained a model to classify images into seven categories. I wrote the command-line demo that shows the three most likely predictions for each image. |
